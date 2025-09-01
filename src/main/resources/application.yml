@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: QuoraReactiveApp
+  elasticsearch:
+      uris: http://localhost:9200
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: Quora
+      auto-index-creation: true
+  jackson:
+    default-property-inclusion: non_null
+  ai:
+    openai:
+      api-key: ${GEMINI_API_KEY}
+
+
+
+
+
+
